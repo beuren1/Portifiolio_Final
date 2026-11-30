@@ -153,9 +153,9 @@ for (const page of Object.keys(fixtures)) {
   const slider = document.querySelector('.home-projects-slider')
   const track = document.querySelector('.home-projects-track')
   const cardCount = track.children.length / 2
-  assert.equal(track.children.length, 16)
-  assert.equal(track.children[0].querySelector('h3').textContent, 'CineVerse')
-  assert.equal(track.children[0].querySelector('a').getAttribute('href'), 'projects.html#cineverse')
+  assert.equal(track.children.length, 18)
+  assert.equal(track.children[0].querySelector('h3').textContent, 'Ofertech')
+  assert.equal(track.children[0].querySelector('a').getAttribute('href'), 'projects.html#ofertech')
   for (const clone of track.children.slice(cardCount)) {
     assert.equal(clone.getAttribute('aria-hidden'), 'true')
     assert(clone.querySelectorAll('a').every(link => link.tabIndex === -1))
